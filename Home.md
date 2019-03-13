@@ -1,0 +1,1 @@
+Slack channel in Oro Community slack - https://join.slack.com/t/orocommunity/shared_invite/enQtNTI0MzcyNzA2NjU5LWJhMmVhYWExNWEyYzdjMjdjNjVlNjIzZGUxZjBmYTVmYzE5NWRjMzc5YzMwYmQxOWRhMjYwN2I3Njc4ZjM4MTQ
